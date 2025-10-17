@@ -1,0 +1,9 @@
+#VS Code
+.vscode/
+
+#Compiled source files
+*.com
+*.class
+*.dll
+*.exe
+*.o
